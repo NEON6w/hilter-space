@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+lib2/pairing/
+core/db/data/*.db
+core/db/data/*.db-shm
+core/db/data/*.db-wal
+core/db/data/*.json.migrated
